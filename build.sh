@@ -6,8 +6,8 @@ OUT_DIR="$PWD/out"
 PROFILE_DIR="$PWD/profile"
 REPO_DIR="$PWD/local-repo/x86_64"
 AUR_DIR="$PWD/aur-build"
-ISO_NAME="ShinobiOS-1.0-x86_64.iso"
-ZIP_NAME="ShinobiOS-1.0-x86_64.zip"
+ISO_NAME="ShinobiOS-1.1-x86_64.iso"
+ZIP_NAME="ShinobiOS-1.1-x86_64.zip"
 
 echo "=== [1/5] Проверка зависимостей на хост-системе ==="
 sudo pacman -S --needed --noconfirm archiso base-devel git zip

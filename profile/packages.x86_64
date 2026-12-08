@@ -172,3 +172,11 @@ lutris
 nvidia-open-dkms
 nvidia-utils
 lib32-nvidia-utils
+
+# Полировка и утилиты ShinobiOS 1.1
+fastfetch
+goverlay
+game-devices-udev
+power-profiles-daemon
+ttf-jetbrains-mono-nerd
+noto-fonts-emoji

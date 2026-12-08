@@ -1,0 +1,6 @@
+#!/bin/bash
+export MANGOHUD=1
+export vblank_mode=0
+export __GL_SYNC_TO_VBLANK=0
+export SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS=0
+exec gamemoderun "$@"

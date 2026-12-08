@@ -23,6 +23,7 @@ file_permissions=(
   ["/usr/local/bin/Installation_guide"]="0:0:755"
   ["/usr/local/bin/livecd-sound"]="0:0:755"
   ["/usr/local/bin/shinobi-emulators"]="0:0:755"
+  ["/usr/local/bin/shinobi-boost"]="0:0:755"
   ["/etc/skel/Desktop/install-shinobios.desktop"]="0:0:755"
   ["/etc/shadow"]="0:0:400"
   ["/etc/sudoers.d/g_wheel"]="0:0:440"

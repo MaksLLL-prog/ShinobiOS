@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Центр эмуляторов ShinobiOS
+Comment=Установка консольных эмуляторов в один клик
+Exec=/usr/local/bin/shinobi-emulators
+Icon=applications-games
+Terminal=false
+Categories=Game;
