@@ -1,0 +1,16 @@
+#!/bin/bash
+CHOICES=$(zenity --list --checklist \
+  --title="ShinobiOS — Центр эмуляторов" \
+  --text="Выберите эмуляторы для установки:" \
+  --width=550 --height=420 \
+  --column="Выбор" --column="Пакет" --column="Платформа" \
+  TRUE "retroarch" "RetroArch (Мультисистемный комбайн)" \
+  FALSE "dolphin-emu" "Dolphin (GameCube / Wii)" \
+  FALSE "pcsx2" "PCSX2 (PlayStation 2)" \
+  FALSE "ppsspp" "PPSSPP (PlayStation Portable)" \
+  FALSE "duckstation-gpl" "DuckStation (PlayStation 1)" \
+  --separator=" ")
+
+if [ -n "$CHOICES" ]; then
+  konsole -e bash -c "yay -S --needed $CHOICES; echo 'Установка завершена! Нажмите Enter'; read"
+fi

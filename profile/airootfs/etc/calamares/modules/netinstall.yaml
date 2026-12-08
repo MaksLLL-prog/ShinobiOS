@@ -1,0 +1,21 @@
+- name: "Игровые лаунчеры и Proton"
+  description: "Steam, Lutris и менеджер версий Proton-GE"
+  selected: true
+  packages:
+    - steam
+    - lutris
+    - protonup-qt
+- name: "Оптимизация производительности"
+  description: "Gamemode, MangoHud и Gamescope"
+  selected: true
+  packages:
+    - gamemode
+    - lib32-gamemode
+    - mangohud
+    - lib32-mangohud
+    - gamescope
+- name: "Утилиты эмуляторов"
+  description: "Графический центр установки эмуляторов ShinobiOS"
+  selected: true
+  packages:
+    - zenity

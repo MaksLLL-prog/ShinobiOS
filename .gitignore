@@ -1,0 +1,7 @@
+work/
+out/
+aur-build/
+local-repo/
+*.iso
+*.zip
+*.qcow2

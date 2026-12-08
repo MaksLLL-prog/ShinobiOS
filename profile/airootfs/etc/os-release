@@ -1,0 +1,5 @@
+NAME="ShinobiOS"
+PRETTY_NAME="ShinobiOS Gaming Edition"
+ID=shinobios
+ID_LIKE=arch
+ANSI_COLOR="0;36"
