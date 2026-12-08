@@ -1,0 +1,25 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": { "1": "cyan" },
+    "padding": { "top": 1, "right": 3 }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "kernel",
+    "uptime",
+    "packages",
+    "de",
+    "wm",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "break",
+    "colors"
+  ]
+}

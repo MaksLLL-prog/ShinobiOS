@@ -180,3 +180,10 @@ game-devices-udev
 power-profiles-daemon
 ttf-jetbrains-mono-nerd
 noto-fonts-emoji
+
+# Технический и визуальный апгрейд ShinobiOS 1.2
+zram-generator
+plymouth
+ananicy-cpp
+cachyos-ananicy-rules-git
+python-pillow

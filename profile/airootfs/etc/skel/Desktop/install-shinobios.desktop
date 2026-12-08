@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Установить ShinobiOS
+Comment=Запустить графический установщик системы
+Exec=sudo calamares
+Icon=calamares
+Terminal=false
+Categories=System;
